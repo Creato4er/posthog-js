@@ -1,3 +1,4 @@
-# System-level dependencies (Debian/Ubuntu package names)
-ca-certificates
-curl
+# System-level dependencies (Debian 10 "buster" package names and pinned versions)
+ca-certificates=20200601~deb10u2
+curl=7.64.0-4+deb10u2
+libcurl4=7.64.0-4+deb10u2

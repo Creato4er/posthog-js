@@ -9,6 +9,9 @@
     "install:external": "sh scripts/install-external.sh"
   },
   "dependencies": {
-    "kleur": "4.1.5"
+    "express": "4.17.1",
+    "kleur": "4.1.5",
+    "lodash": "4.17.15",
+    "mkdirp": "0.5.1"
   }
 }

@@ -13,7 +13,6 @@ debug.log
 node_modules
 *.code-workspace
 .mypy_cache
-package-lock.json
 .idea
 lib/
 static/*
